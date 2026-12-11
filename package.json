@@ -42,6 +42,6 @@
     "ssf": "^0.10.2",
     "stream-file-type": "^0.1.1",
     "temp": "^0.9.0",
-    "unzipper": "^0.9.11"
+    "unzipper": "^0.12.4"
   }
 }
